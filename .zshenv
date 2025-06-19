@@ -2,8 +2,8 @@
 export PATH=/snap/bin:$PATH
 
 # python, pipenv
-export PATH=$PATH:$HOME/miniconda3/bin
-export PATH="$PATH:$HOME/.local/bin"
+# export PATH=$PATH:$HOME/miniconda3/bin
+# export PATH="$PATH:$HOME/.local/bin"
 export WORKON_HOME="$HOME/miniconda3/envs"
 
 # cmake
