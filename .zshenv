@@ -5,6 +5,7 @@ export PATH=/snap/bin:$PATH
 # export PATH=$PATH:$HOME/miniconda3/bin
 # export PATH="$PATH:$HOME/.local/bin"
 export WORKON_HOME="$HOME/miniconda3/envs"
+export PATH=/opt/uv:$PATH
 
 # cmake
 export PATH=$HOME/cmake/bin:$PATH
@@ -27,8 +28,10 @@ export PATH=$JAVA_HOME/bin:$PATH
 # protoc
 export PATH=/opt/protoc/bin:$PATH
 
-# emacs-lsp-booster
-export PATH=$PATH:/opt/emacs-lsp-booster/bin
+# ### emacs
+# for tree-sitter.so
+export LD_LIBRARY_PATH=$LD_LIBRARY_PATH:/usr/local/lib
+export PATH=$HOME/emacs-30.2/src:$PATH
 
 # ### emacs lsps
 # cmake lsp
