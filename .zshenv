@@ -6,6 +6,7 @@ export PATH=/snap/bin:$PATH
 # export PATH="$PATH:$HOME/.local/bin"
 export WORKON_HOME="$HOME/miniconda3/envs"
 export PATH=/opt/uv:$PATH
+export UV_DEFAULT_INDEX="https://pypi.tuna.tsinghua.edu.cn/simple"
 
 # cmake
 export PATH=$HOME/cmake/bin:$PATH
@@ -16,6 +17,9 @@ export PATH=$LLVM_HOME/bin:$PATH
 
 # node
 export PATH=$HOME/node/bin:$PATH
+
+# bun
+export PATH=$HOME/.bun/bin:$PATH
 
 # maven
 export M2_HOME=/opt/maven
@@ -33,7 +37,13 @@ export PATH=/opt/protoc/bin:$PATH
 export LD_LIBRARY_PATH=$LD_LIBRARY_PATH:/usr/local/lib
 export PATH=$HOME/emacs-30.2/src:$PATH
 
+# ## go-grip
+export PATH=/opt/go-grip:$PATH
+
 # ### emacs lsps
+# python lsp
+export PATH=/opt/ty:$PATH
+
 # cmake lsp
 export PATH=/opt/neocmakelsp/bin:$PATH
 
@@ -43,5 +53,8 @@ export PATH=/opt/taplo:$PATH
 
 ### rust config
 export RUSTUP_DIST_SERVER=https://mirrors.tuna.tsinghua.edu.cn/rustup
+
+# FZF: use ripgrep as the backend (much faster on large repos)
+export FZF_DEFAULT_COMMAND='rg --files --hidden --follow --glob "!.git/*"'
 
 . "$HOME/.cargo/env"
