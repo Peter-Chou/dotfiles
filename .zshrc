@@ -77,10 +77,37 @@ ZSH_THEME="powerlevel10k/powerlevel10k"
 # Custom plugins may be added to $ZSH_CUSTOM/plugins/
 # Example format: plugins=(rails git textmate ruby lighthouse)
 # Add wisely, as too many plugins slow down shell startup.
-plugins=(git
+plugins=(
+    git  #  gst = git status; gc = git commit; gp = git push; gco = git checkout
+         # ga = git add .; gcm = git commit -m; gp = git push; gpl = git pull;
+         # gcb = git checkout -b; glog =git log --oneline --decorate --graph;
+         # gd = git diff; grb = git rebase;
+
+    # Cloud & Infrastructure
+    docker          # dps = docker ps ; dpa = docker ps -a
+    docker-compose  # dce = docker-compose exec
+
+    # Programming Languages & Tools
+    python
+    pip
+    node
+    npm
+    yarn
+
+    # Productivity Boosters
+    sudo              # Press ESC twice to add sudo to previous command
+    extract           # Universal archive extractor (works with .tar, .zip, .gz, etc.)
+    z                 # Jump to frequently used directories
+    history           # Enhanced history commands
+    command-not-found # Suggests package to install for missing commands
+
+    # Community Plugins (must be last)
 	zsh-autosuggestions
 	zsh-syntax-highlighting
-       	history)
+    zsh-fzf-history-search
+    zsh-history-substring-search
+    you-should-use  # https://github.com/MichaelAquilina/zsh-you-should-use
+    )
 
 source $ZSH/oh-my-zsh.sh
 
