@@ -102,11 +102,11 @@ plugins=(
     command-not-found # Suggests package to install for missing commands
 
     # Community Plugins (must be last)
-	zsh-autosuggestions
-	zsh-syntax-highlighting
-    zsh-fzf-history-search
-    zsh-history-substring-search
-    you-should-use  # https://github.com/MichaelAquilina/zsh-you-should-use
+	zsh-autosuggestions  # https://github.com/zsh-users/zsh-autosuggestions
+	zsh-syntax-highlighting  # https://github.com/zsh-users/zsh-syntax-highlighting
+    zsh-fzf-history-search  # https://github.com/joshskidmore/zsh-fzf-history-search
+    zsh-history-substring-search  # https://github.com/zsh-users/zsh-history-substring-search
+    zsh-you-should-use  # https://github.com/MichaelAquilina/zsh-you-should-use
     )
 
 source $ZSH/oh-my-zsh.sh
