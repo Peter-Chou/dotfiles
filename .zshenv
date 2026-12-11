@@ -37,6 +37,15 @@ export PATH=/opt/protoc/bin:$PATH
 export LD_LIBRARY_PATH=$LD_LIBRARY_PATH:/usr/local/lib
 export PATH=$HOME/emacs-30.2/src:$PATH
 
+# WSLg: the Wayland clipboard bridge cannot sync with Windows; use XWayland.
+emacs() {
+  if [ -S /tmp/.X11-unix/X0 ]; then
+    GDK_BACKEND=x11 DISPLAY=:0 command emacs "$@"
+  else
+    command emacs "$@"
+  fi
+}
+
 # ## go-grip
 export PATH=/opt/go-grip:$PATH
 
